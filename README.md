@@ -1,4 +1,4 @@
-# 도트 수호탑 — 공개 시험판
+# 수호탑 디펜스 — 공개 시험판
 
 https://qsc8891-hub.github.io/guardian-tower-play/
 
