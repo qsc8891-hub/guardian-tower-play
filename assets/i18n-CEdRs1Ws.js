@@ -1,0 +1,1 @@
+export{n as tr}from"./i18n-CIl5vTJW.js";import"./lang-D0YkKkLX.js";
